@@ -1,0 +1,1 @@
+# The documentation and wiki of this project can be found over on [deckbrew.xyz](https://deckbrew.xyz/en/user-guide/home)
